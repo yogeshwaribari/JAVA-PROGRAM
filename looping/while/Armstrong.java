@@ -30,19 +30,29 @@ class Armstrong
 		int t = no;
 		int count =0;
 		int sum=0;
+		
 
 		while(t>0)
 		{
 			count++;
-			
-			while(t>i)
+			t=t/10;
+		}
+		t=no;	
+			while(t>0)
 			{
-				p =p*d;
+				int d=t%10;
+				int p=1;
+				int i=1;
+			
+			while(i<=count)
+			{
+				p=p*d;
 				i++;
 			}
 			sum = sum+p;
 			t = t/10;
-		}
+			}
+		
 		if(no==sum)
 		{
 			System.out.println("Armstrong Number");
