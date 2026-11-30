@@ -28,13 +28,13 @@ class Armstrong
 		System.out.println("Enter a Number");
 		int no = xyz.nextInt();
 		int t = no;
-		int count =0;
+		int cnt =0;
 		int sum=0;
 		
 
 		while(t>0)
 		{
-			count++;
+			cnt++;
 			t=t/10;
 		}
 		t=no;	
@@ -44,7 +44,7 @@ class Armstrong
 				int p=1;
 				int i=1;
 			
-			while(i<=count)
+			while(i<=cnt)
 			{
 				p=p*d;
 				i++;
