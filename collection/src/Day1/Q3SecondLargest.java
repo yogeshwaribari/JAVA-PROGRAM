@@ -32,7 +32,7 @@ public class Q3SecondLargest {
 					max1=max;
 					max=val;
 				}
-				else if(max1>val && val!=max)
+				else if(max1<val && val!=max)
 				{
 					max1=val;
 				}
