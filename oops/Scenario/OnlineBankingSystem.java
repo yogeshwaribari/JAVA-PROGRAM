@@ -21,7 +21,7 @@ Implement using:
  Interface
  Loose Coupling*/
 import java.util.*;
-interface Calculatecharge
+interface calculatecharge
 {
 	void calculateyearly();
 }
