@@ -6,9 +6,9 @@ class Q37String
 	{
 		Scanner xyz=new Scanner(System.in);
 		System.out.println("Enter String");
-		String str=xyz.nextLine();
+		String s=xyz.nextLine();
 		int cnt=0;
-		for(int i=0;i<str.length();i++)
+		for(int i=0;i<s.length();i++)
 		{
 			char ch=str.charAt(i);
 			if(ch=='a' || ch=='i'||ch=='o'||ch=='u'||ch=='e')
