@@ -1,0 +1,40 @@
+/*sql*/
+1. select m.mname,b.bname,b.author,bor.bor_date,bor.return_date from members m inner join 
+borrow bor on m.mid=bor.mid inner join book b on b.bid=bor.bid;
+
+2. select m.mid,m.mname,m.city,m.join_date,m.memtype from members m left join 
+borrow bor on m.mid=bor.mid where bor.mid is null;
+
+3. select b.bname,count(bor.bid) as total from book b inner join borrow bor on 
+b.bid=bor.bid group by b.bid,b.bname having count(bor.bid)>1 order by total desc;
+
+6. select m.mid,m.mname from members m inner join borrow bor on m.mid=bor.mid inner join 
+book b on b.bid=bor.bid where b.category="programming" group by m.mid;
+
+9. delimiter //
+mysql> create procedure GetMemberBorrowingHistory(IN mid int)
+    -> begin
+    -> select m.mid,b.bname,bor.bor_date,bor.return_date from members m inner join borrow 
+	bor on m.mid=bor.mid inner join book b on b.bid=bor.bid where m.mid=mid;
+    -> end
+    -> //
+Query OK, 0 rows affected (2.04 sec)
+
+mysql> call GetMemberBorrowingHistory(1)//
+
+10. delimiter // 
+mysql> create procedure GetActiveMembers(IN mcnt int)
+    -> begin
+    -> select m.mname,m.city,count(bor.bor_id) as total from members m inner join 
+	borrow bor on m.mid=bor.mid group by m.mid,m.mname having count(bor.bor_id)>=mcnt;
+    -> end
+    -> //
+mysql> call GetActiveMembers(2)//
+
+7.> create view CurrentBorrowedBooks as select m.mname,b.bname,bor.bor_date,m.memtype 
+from members m inner join borrow bor on m.mid=bor.mid inner join book b on b.bid=bor.bid 
+where bor.return_date is null;
+    -> //
+Query OK, 0 rows affected (0.34 sec)
+
+mysql> select * from CurrentBorrowedBooks//
