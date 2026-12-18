@@ -3,7 +3,13 @@
   4 3 2 1
     3 2 1
       2 1
-        1   */
+        1  
+upar ka question solve kar rahi thi ban gaya ye 
+5 4 3 2 1
+4 3 2 1
+3 2 1
+2 1
+1		*/
 class Q35pattern
 {
 	public static void main(String x[])

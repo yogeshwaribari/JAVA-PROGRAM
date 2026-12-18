@@ -34,6 +34,7 @@ public class Q1DuplicateEle {
 		}
 		System.out.println(list);
 
+		
 	}
 
 }
