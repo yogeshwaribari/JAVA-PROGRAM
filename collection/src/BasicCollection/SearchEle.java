@@ -8,7 +8,7 @@ Output:
 Element Found
 Index: 2
 */
-package Day1;
+package BasicCollection;
 import java.util.*;
 public class SearchEle {
 

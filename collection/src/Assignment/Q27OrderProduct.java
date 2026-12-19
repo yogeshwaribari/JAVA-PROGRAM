@@ -32,7 +32,7 @@ Total Sales:
 90000*/
 package Assignment;
 import java.util.*;
-class Order
+class Orders
 {
 	private  int Id;
 	private String custName;
@@ -71,7 +71,7 @@ class Order
 	private String proName;
 	private double amt;
 	
-	Order(int id,String custName,String proName,double amt)
+	Orders(int id,String custName,String proName,double amt)
 	{
 		this.Id=id;
 		this.custName=custName;
@@ -86,7 +86,7 @@ public class Q27OrderProduct {
 		Scanner xyz=new Scanner(System.in);
 		System.out.println("Enter number of order");
 		int n=xyz.nextInt();
-		Vector<Order> v=new Vector<>();
+		Vector<Orders> v=new Vector<>();
 		
 		do {
 			System.out.println("1. Add orders\r\n"

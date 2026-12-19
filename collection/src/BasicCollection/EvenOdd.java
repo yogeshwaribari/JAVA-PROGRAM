@@ -6,7 +6,7 @@ Output:
 Even Count: 4
 Odd Count: 3
 */
-package Day1;
+package BasicCollection;
 
 import java.util.ArrayList;
 import java.util.Scanner;
