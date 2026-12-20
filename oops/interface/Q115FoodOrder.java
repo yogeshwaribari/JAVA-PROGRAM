@@ -40,6 +40,7 @@ class Burger implements FoodOrder
 	public void placeOrder()
 	{
 		int amt=100;
+		
 		System.out.println("Burger Ordered");
 		System.out.println("Total Cost :"+(amt*quantity));
 	}
