@@ -71,6 +71,7 @@ public class Multiplethread {
 		s.join();
 		System.out.println("Thread name "+t.getName());
 		t.start();
+		t.join();
 	
 	}
 
