@@ -39,9 +39,9 @@ business rule validation using exceptions. Age validation prevents unauthorized 
 				 System.out.println("eligible for voting");
 			 }
 		 }
-		 catch(VotingException e)
+		 catch(VotingException ex)
 		 {
-			 System.out.println(e.getMessage());
+			 System.out.println(ex.getMessage());
 		 }
 	 }
  }
